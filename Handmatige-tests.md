@@ -1,0 +1,4 @@
+1. Keyboard test - Dit verliep soepel aan de hand van je keyboard kun je goed navigeren door de pagina, het is goed te zien wat er wordt geselecteerd / waar de focus ligt elke keer dat je 'tabt'. Bovendien is de gehele navbar niet te selecteren, dit zou gefixt moeten worden door tabindex="0" in de code toe te voegen.
+2. Screenreader test - Zoals eerder aangegeven staan nu bij alle foto's en links een alt-text. 
+3. Interactive elements - Er moet voor gezorgd worden dat alle interactieve elementen onderstreept worden, een focus en een hover in de code hebben zodat er onderscheid kan worden gemaakt tussen deze elementen en de andere normale elementen op de pagina. En dit staat er.
+4. headings and landmarks zijn op een logische en hiërarchische manier onder elkaar gezet. Van de header boven en footer onder en de h1 boven en h2 onder bijvoorbeeld alles moet in een logische volgorde zijn om zo geen verwarring te veroorzaken.
